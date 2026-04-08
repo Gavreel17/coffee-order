@@ -1,0 +1,20 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "6CMy4MKsGfjl6SUxLqoK2"
+uri = "file://artifacts/coffee-ordering/assets/images/icon.png"
+type = "image"
+title = "coffee app icon"
+
+[[generated]]
+id = "6-SLg_ZfGwm4h2nOfbsah"
+uri = "file://artifacts/coffee-ordering/assets/images/coffee_banner.png"
+type = "image"
+title = "coffee shop banner"
+
+[[generated]]
+id = "ePudX_yeoT7MsA3k2LJnY"
+uri = "file://artifacts/coffee-ordering/assets/images/coffee_menu.png"
+type = "image"
+title = "coffee menu hero"
